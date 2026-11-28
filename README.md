@@ -10,7 +10,7 @@ Location   : maharashtra, india
 Tech Stuff : rust, c++, solana, anchor, mern, python
 Hobbies    : reading philosophies
 -----------------------------
-Discord : @not_rashcasm | Telegram : @rashminc | X : @rashcasm
+Discord : @not_rashcasm | Telegram : @minminhehe | X : @rashcasm
 ```
 ### Btw, all my private commits are "private" cause of internship.
 
