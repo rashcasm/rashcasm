@@ -2,7 +2,7 @@
 rashcasm@github
 -----------------------------
 Name       : rashmin
-Status     : chief of staff @ eigi ai
+Status     : something @ eigi ai
              ex-quant @ win, ex-algo @ aimfi
 Location   : maharashtra, india
 Tech Stuff : rust, c++, solana, anchor, mern, python
